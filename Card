@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card de Perfil</title>
+<style>
+.index{
+    width: 400px;
+    height: 650px;
+    color: black;
+    text-align: center;
+    background: whitesmoke;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    box-shadow: inset;
+    border-radius: 20%;
+    font-family: "Poppins", serif;
+    color: rgb(5, 5, 5);
+    border: 2px solid #333;
+     top:  20px;
+     left:  700px;
+    
+        }
+
+    .index:hover {
+  transform: scale(2.2);
+   box-shadow: 15px 15px 15px 15px rgba(0, 0, 0, 0.5);
+}
+.button{
+    background: blueviolet;
+}
+.button:hover {
+  background: black  ;
+   transition: all 3s ease;
+}
+
+</style> 
+</head>
+<body>
+    <div class="index">
+        <img src="foto.jpg" alt="foto" width="auto" height="350">
+
+        <h1>Conradho Tromm</h1>
+        <h1> Operador de Telecobrança</h1>
+        <p>Recebe ligações feitas pelo sistema ou 0800 e atende o cliente conforme a situação requerer ,mas sempre mantendo a cordialidade e respeito mesmo quando o cliente não faz o mesmo</p>
+        <button class="button"  type="submit">hello</button>
+    </div>
+
+    
+</body>
+</html>
